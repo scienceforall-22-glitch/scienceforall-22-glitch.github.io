@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://scienceforall-22-glitch.github.io/sitemap.xml
